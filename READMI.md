@@ -19,6 +19,6 @@
 - [**DO9 - настройка метрик логов и Alert Manager**](\DO9_Monitoring.ID_1220168-1\src\report_09.md)
 - [**DO10 - знакомаство с kubernetes и написание собственного манифеста**](\DO10_BasicK8s.ID_1220169-1\src\report_10.md)
 - [**DO11 - развертывание собственного кластера k3s**](\DO11_AdvK8s.ID_1220170-1\src\report_11.md)
-- [**DO12 - написание конфигураций для kustomize; написание helm-чартов**](\DO12_Helm.ID_1220171-1\src\report_12.md)
+- [**DO12 - написание конфигураций для kustomize; написание helm-чартов**](DO12_Helm.ID_1220171-1/src/report_12.md)
 - [**DO13 - настройка CI/CD**](DO13_CICD_Pipeline_ID_1294127-2\src\report_13.md)
 - [**DO14 - финальный проект**](\DO14_Final_ID_1294102-Team_TL_onionyas_1c5eb4fd_96bf_447c-1\src\REPORT.MD)
