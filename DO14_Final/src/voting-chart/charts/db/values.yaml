@@ -1,0 +1,12 @@
+image:
+  repository: postgres
+  tag: 15-alpine
+replicaCount: 1
+service:
+  port: 5432
+auth:
+  user: postgres
+  password: postgres
+  dbname: postgres
+persistence:
+  size: 1Gi

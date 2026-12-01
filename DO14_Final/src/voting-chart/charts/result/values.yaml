@@ -1,0 +1,14 @@
+image:
+  name: do14-result
+  pullPolicy: IfNotPresent
+replicaCount: 1
+service:
+  type: LoadBalancer
+  port: 8081
+  targetPort: 80
+postgres:
+  host: db
+  port: 5432
+  user: postgres
+  password: postgres
+  dbname: postgres

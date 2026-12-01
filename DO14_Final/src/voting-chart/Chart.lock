@@ -1,0 +1,18 @@
+dependencies:
+- name: vote
+  repository: file://charts/vote
+  version: 0.1.0
+- name: result
+  repository: file://charts/result
+  version: 0.1.0
+- name: worker
+  repository: file://charts/worker
+  version: 0.1.0
+- name: redis
+  repository: file://charts/redis
+  version: 0.1.0
+- name: db
+  repository: file://charts/db
+  version: 0.1.0
+digest: sha256:37afcc1e3e7d4ab5fc5ba0706d5b16e7063bf591b48525eccec6750cff931559
+generated: "2026-10-17T22:32:58.34319582+03:00"

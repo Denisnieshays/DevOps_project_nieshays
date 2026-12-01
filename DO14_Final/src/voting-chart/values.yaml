@@ -1,0 +1,5 @@
+global:
+  registry: "192.168.10.100:30500"
+  imageTag: "latest"
+  postgresPassword: "postgres"
+  postgresUser: "postgres"

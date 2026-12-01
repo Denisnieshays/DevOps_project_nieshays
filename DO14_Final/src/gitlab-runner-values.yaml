@@ -1,0 +1,21 @@
+gitlabUrl: https://git.21-school.ru
+
+rbac:
+  create: true
+
+serviceAccount:
+  create: true
+
+runners:
+  secret: gitlab-runner-secret
+  config: |
+    [[runners]]
+      [runners.kubernetes]
+        namespace = "gitlab-runner"
+        image = "docker:stable"
+        service_account = "ci-deployer"
+        cpu_request = "500m"
+        cpu_limit = "1"
+        memory_request = "512Mi"
+        memory_limit = "1Gi"
+        privileged = true

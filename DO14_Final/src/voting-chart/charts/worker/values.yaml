@@ -1,0 +1,13 @@
+image:
+  name: do14-worker
+  pullPolicy: IfNotPresent
+replicaCount: 1
+redis:
+  host: redis
+  port: 6379
+postgres:
+  host: db
+  port: 5432
+  user: postgres
+  password: postgres
+  dbname: postgres
