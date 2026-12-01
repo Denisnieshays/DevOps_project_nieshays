@@ -2,7 +2,7 @@
 
 ### Linux
 
-- [**D01 - установка и настройка вм**](\D01_Linux.ID_356272-1\src\report.md)
+- [**D01 - установка и настройка вм**](D01_Linux.ID_356272-1\src\report.md)
 - [**DO2 - настройка сети между несколькими машинами**](\DO2_LinuxNetwork.ID_356275-1\src\report02.md)
 - [**DO3 - написание bash-скрипта для вывода информации о хосте**](\DO3_LinuxMonitoring_v1.0.ID_356278-1\src\report.md)
 - [**DO4 - первое знакомство с мониторингом**](\DO4_LinuxMonitoring_v2.0.ID_356280-1\src\report.md)
